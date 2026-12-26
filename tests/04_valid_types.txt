@@ -1,0 +1,10 @@
+// all five data types
+int i = 3;
+double d = i;
+boolean b = i < 5 && !false;
+char c = 'A';
+String s = "GlassJava";
+print(d);
+print(b);
+print(c);
+print(s + " " + i);

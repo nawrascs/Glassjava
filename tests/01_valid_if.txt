@@ -1,0 +1,6 @@
+int x = 9;
+int result = 0;
+if (x > 7) {
+    result = x + 1;
+    print(result);
+}

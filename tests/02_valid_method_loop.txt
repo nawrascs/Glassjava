@@ -1,0 +1,11 @@
+int sumUpTo(int n) {
+    int total = 0;
+    int i = 1;
+    while (i <= n) {
+        total = total + i;
+        i = i + 1;
+    }
+    return total;
+}
+int ans = sumUpTo(4);
+print(ans);

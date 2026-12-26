@@ -1,0 +1,4 @@
+int f(int n) {
+    if (n > 0) { return n; }
+}
+print(f(1));

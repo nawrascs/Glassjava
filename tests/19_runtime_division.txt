@@ -1,0 +1,3 @@
+print("start");
+print(100 / 0);
+print("never");
